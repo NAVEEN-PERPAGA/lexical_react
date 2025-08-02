@@ -72,7 +72,7 @@ export default function Notes({
     // const currentNoteName = folders[folderIndex].files.find((file) => file.id === fileId)?.name
 
     return (
-        <div className='w-full flex h-screen justify-center items-center'>
+        <div className='w-full flex h-screen'>
             <LexicalComposer initialConfig={initialConfig} >
                 <div className='px-12'>
                     <ToolbarPlugin
